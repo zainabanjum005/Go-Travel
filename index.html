@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>travel website</title>
+    <link rel = "stylesheet" href="css\style.css">
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+    <link rel = "stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="css\swiper-bundle.min.css">
+
+</head>
+<body>
+    <!-- header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav_logo">
+                <img src = "/images/logo.svg" alt="image">
+                <span>
+                    GoTravel
+                </span>
+            </a>
+            <div class="nav_menu" id="nav-menu">
+                
+                <ul class="nav_list">
+                    <li>
+                        <a href="#home" class="nav_link active-link">Home</a>
+
+                    </li>
+
+                     <li>
+                        <a href="#destinations" class="nav_link active-link">Destinations</a>
+                    </li>
+
+                     <li>
+                        <a href="#testimonials" class="nav_link active-link">Testimonials</a>
+                    </li>
+
+                     <li>
+                        <a href="#gallery" class="nav_link active-link">Gallery</a>
+                    </li>
+
+                     <li>
+                        <a href="#contact" class="nav_link active-link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- close button -->
+                 <div class="nav_close" id="nav-close">
+                    <i class="ri-close-large-line"></i>
+                 </div>
+            </div>
+
+            <div class="nav_buttons">
+                <!-- theme button -->
+                 <i class="ri-moon-fill nav_theme" id="theme_button" ></i>
+
+                 <!-- toggle button -->
+                  <div class="nav_toggle" id="nav-toggle">
+                    <i class="ri-apps-2-fill"></i>
+                  </div>
+            </div>
+
+        </nav>
+    </header>
+    <!-- main -->
+     <main class="main">
+        <section class="home section">
+            <img src="/images/bg1.jpg" alt="image" class="home_bg">
+            <div class="home_blur"></div>
+
+            <div class="home_container container grid">
+                <div class="home_data">
+                    <h1 class="home_title">Travel <br> Around <br> The world</h1>
+
+                    <p class="home_description">explore the best beautiful tourist spots in the countries and see the world on all ayour adventures</p>
+                </div>
+
+                
+
+                <div class="home_swiper swiper ">
+                    <div class="swiper-wrapper">
+                        <article class="home_article swiper-slide">
+                            <img src="/images/home bg1.jpg" alt="image" class="home_img">
+                        </article>
+
+                         <article class="home_article swiper-slide">
+                            <img src="/images/home bg2.jpg" alt="image" class="home_img">
+                        </article>
+
+                         <article class="home_article swiper-slide">
+                            <img src="/images/home bg3.jpg" alt="image" class="home_img">
+                        </article>
+
+                         <article class="home_article swiper-slide">
+                            <img src="/images/home bg4.jpg" alt="image" class="home_img">
+                        </article>
+                    </div>
+
+
+                      <!-- If we need navigation buttons -->
+                      <div class="swiper-button-prev">
+                        <i class="ri-arrow-right-long-line"></i>
+                      </div>
+
+                      <div class="swiper-button-next">
+                        <i class="ri-arrow-left-long-line"></i>
+                      </div>
+
+                      
+                </div>
+                <a href="#destination" class="button button_opa-30">
+                    Explore the world
+                    <i class="ri-arrow-right-long-line"></i>
+                </a>
+            </div>
+        </section>
+
+        <section class ="destination_secction" id="Destination">
+            <h2 class="section_title">Find your best <br> Destination</h2>
+
+            <div class="destination_container container grid">
+                <article class="destination_card">
+                    <img src="/images/des 1.jpg" alt="image" class="destination_img">
+
+                    <div class="destination_data">
+
+                        <!-- <h3 class="destination_subtitle">Bali</h3> -->
+                        <h2 class="destination_title">Island</h2>
+                        <p class="destination_country">
+                            <i class="ri-map-pin-2-fill"></i>
+                            <span>Indonesia</span>
+                        </p>
+
+                    </div>
+                </article>
+
+                <div class="destination_container container grid">
+                <article class="destination_card">
+                    <img src="/images/des 2.jpg" alt="image" class="destination_img">
+
+                    <div class="destination_data">
+
+                        <!-- <h3 class="destination_subtitle">Bali</h3> -->
+                        <h2 class="destination_title">Island</h2>
+                        <p class="destination_country">
+                            <i class="ri-map-pin-2-fill"></i>
+                            <span>Indonesia</span>
+                        </p>
+
+                    </div>
+                </article>
+
+                <div class="destination_container container grid">
+                <article class="destination_card">
+                    <img src="/images/des3.jpg" alt="image" class="destination_img">
+
+                    <div class="destination_data">
+
+                        <!-- <h3 class="destination_subtitle">Bali</h3> -->
+                        <h2 class="destination_title">Island</h2>
+                        <p class="destination_country">
+                            <i class="ri-map-pin-2-fill"></i>
+                            <span>Indonesia</span>
+                        </p>
+
+                    </div>
+                </article>
+                
+            </div>
+        </section>
+
+
+        <!-- testimonial -->
+      <section class="testimonial section" id="testimonial">
+        <h2 class="section_title">What are <br> They saying?</h2>
+
+        <div class="testimonial_container container grid">
+            <img src="/images/travler review.jpg" alt="image" class="testimonial_img">
+
+            <div class="testimonial_swiper swiper">
+                <div class="swiper-wrapper">
+
+                <div class="testimonial_card swiper-slide">
+                    <h2 class="testimonial_title">Emma W</h2>
+                    <p class="testimonial_description">“This website is a traveler’s dream! I found the best hidden spots in Switzerland that I would’ve never discovered on my own. The guides were detailed and super helpful. Truly an unforgettable experience!”</p>
+
+                    <div class="testimonial_profile">
+                        <img src="/images/person1.jpg" alt="image">
+
+                        <div class="testimonial_info">
+                            <h3>will</h3>
+                            <p>photographer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial_card swiper-slide">
+                    <h2 class="testimonial_title">James R</h2>
+                    <p class="testimonial_description">“My Bali vacation was magical thanks to GoTravel. The hotel, food, and tours all exceeded my expectations. I felt safe, relaxed, and inspired throughout my trip. Highly recommend it to anyone who loves adventure!”</p>
+
+                    <div class="testimonial_profile">
+                        <img src="/images/person2.jpg" alt="image">
+
+                        <div class="testimonial_info">
+                            <h3>Rose</h3>
+                            <p>influencer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial_card swiper-slide">
+                    <h2 class="testimonial_title">Aisha K.</h2>
+                    <p class="testimonial_description"> “GoTravel made planning my Thailand trip so easy! From beaches to street markets, everything was organized perfectly. I loved the personalized suggestions and smooth booking process. Can’t wait to plan my next trip!”</p>
+
+                    <div class="testimonial_profile">
+                        <img src="/images/person3.jpg" alt="image">
+
+                        <div class="testimonial_info">
+                            <h3>ella</h3>
+                            <p>traveller</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- </div> -->
+
+                <!-- -- If we need navigation buttons  -->
+                <div class="swiper-button-prev">
+
+                    <i class="ri-arrow-right-long-line"></i>
+                </div>
+                <div class="swiper-button-next">
+                    <i class="ri-arrow-left-long-line"></i>
+                </div>
+            </div>
+        </div>
+      </section>
+
+          <section class="gallery section" id="gallery">
+            <h2 class="section_title">Gallery</h2>
+            <div class="gallery_container container grid">
+                <article class="gallery_card">
+                    <img src="/images/gallery img 1.jpg" alt="image" class="gallery_img">
+
+                    <div class="gallery_shadow"></div>
+                    <div class="gallery_data"></div>
+                    <h3 class="gallery_subtitle">karachi</h3>
+                    <h2 class="gallery_title">thailand</h2>
+                </article>
+
+                <article class="gallery_card">
+                    <img src="/images/gallery img2.jpg" alt="image" class="gallery_img">
+
+                    <div class="gallery_shadow"></div>
+                    <div class="gallery_data"></div>
+                    <h3 class="gallery_subtitle">Nusa</h3>
+                    <h2 class="gallery_title">pakistan</h2>
+                </article>
+                <article class="gallery_card">
+                    <img src="/images/gallery img 3.jpg" alt="image" class="gallery_img">
+
+                    <div class="gallery_shadow"></div>
+                    <div class="gallery_data"></div>
+                    <h3 class="gallery_subtitle">Nusa</h3>
+                    <h2 class="gallery_title">pakistan</h2>
+                </article>
+
+                <article class="gallery_card">
+                    <img src="/images/gallery img 4.jpg" alt="image" class="gallery_img">
+
+                    <div class="gallery_shadow"></div>
+                    <div class="gallery_data"></div>
+                    <h3 class="gallery_subtitle">lahore</h3>
+                    <h2 class="gallery_title">india</h2>
+                </article>
+
+                
+            </div>
+          </section>
+
+          <section class="join section" id="join">
+            <div class="join_container container grid">
+                <div class="join_data">
+                    <h2 class="section_title">your journey<b> starts here</h2>
+                        <p class="join_description">
+                           Every great adventure begins with a single step — and yours starts right here. GoTravel is your guide to discovering breathtaking destinations, hidden gems, and unforgettable experiences around the world. Whether you dream of exploring tropical beaches, ancient cities, or mountain trails, we’ll help you turn those dreams into reality. Pack your bags, follow your curiosity, and let your journey begin today.
+                        </p>
+                        <form action="" class="join_form">
+                            <input type="email"placeholder="enter your email" class="join_input">
+                            <button type= "submit" class="join_button button">
+                                Join our newsletter
+                                <i class="ri-arrow-right-long-line"></i>
+                            </button>
+                        </form>
+                </div>
+
+                <img src="/images/login.jpg" alt="image" class="join_img">
+            </div>
+          </section>
+     </main>
+     <!-- footer -->
+      <footer class="footer">
+        <div class="footer_container container grid">
+            <a href="#" class="footer_logo">
+                <img src="/images/logo.svg" alt="image">
+                <span>Go Travel</span>
+            </a>
+
+            <div class="footer_content grid">
+                <div>
+                <h3 class="footer_title">
+                    About
+                </h3>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#" class="footer_link">About Us</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer_link">Features</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer_link">News and blogs</a>
+                    </li>
+                </ul>
+                </div>
+
+
+                <div>
+                <h3 class="footer_title">
+                    Contact
+                </h3>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#" class="footer_link">Call center</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer_link">Support</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer_link">Contact Us</a>
+                    </li>
+                </ul>
+                </div>
+
+                <div>
+                <h3 class="footer_title">
+                    Support
+                </h3>
+
+                <ul class="footer_links">
+                    <li>
+                        <a href="#" class="footer_link">Privacy Policy</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer_link">Terms and Services</a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer_link">Payments</a>
+                    </li>
+                </ul>
+                </div>
+
+                <h3 class="footer_title">Social</h3>
+                <div class="footer_social">
+                    <a href="https://www.facebook.com/" target="_blank" class="footer_social-link">
+                        <i class="ri-facebook-circle-fill"></i>
+                    </a>
+
+                    <a href="https:/www.instagram.com/" target="_blank" class="footer_social-link">
+                        <i class="ri-instagram-fill"></i> 
+                    </a>
+
+                    <a href="https:/www.Twitter.com/" target="_blank" class="footer_social-link">
+                        <i class="ri-twitter-x-fill"></i>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <span class="footer_copy">
+            &#169; All rights reserved by Travellers
+        </span>
+      </footer>
+
+      <a href="" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+      </a>
+<!-- ScrollReveal -->
+<script src="js/scrollreveal.min.js"></script>
+
+<!-- Swiper JS -->
+<script src="js/swiper-bundle.min.js"></script>
+
+<!-- Main JS -->
+<script src="js/script.js"></script>
+<script src="js/swiper-bundle.min.js"></script>
+
+
+</body>
+</html>
