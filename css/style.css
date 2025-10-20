@@ -1082,6 +1082,7 @@ button i{
   .gallery_container {
     grid-template-columns: repeat(2, 500px);
     gap: 2rem;
+    text-align: center;
   }
 
   .footer_container {
